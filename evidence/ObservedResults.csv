@@ -1,0 +1,10 @@
+Control,Status,Observation
+Defender antimalware service,Pass,Enabled
+Defender antivirus,Pass,Enabled
+Defender real-time protection,Pass,Enabled
+Defender security intelligence,Pass,19.2 hours old; local review threshold: 48 hours.
+Firewall - Domain,Pass,Enabled
+Firewall - Private,Pass,Enabled
+Firewall - Public,Pass,Enabled
+System drive encryption,Pass,Volume: FullyEncrypted; protection: On; encrypted: 100%.
+Software update inventory,Review,11 available upgrade entries; validate against vendor advisories.
